@@ -505,7 +505,7 @@ def generate_bill_report(disease: str, bill_items: list[dict]) -> dict:
 
 root_agent = Agent(
     name="medical_bill_checker",
-    model="gemini-2.0-flash",
+    model="gemini-2.0-flash-lite",
     description=(
         "A medical bill verification assistant that checks whether hospital tests "
         "are appropriate for a patient's diagnosis and whether the charges are fair."
